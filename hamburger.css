@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 20px;
+}
+
+.hamburger-icon span {
+  display: block;
+  background-color: white;
+  width: 28px;
+  height: 3px;
+  transition: all 0.5s;
+}
+
+.hamburger-icon span:nth-child(1).active {
+  transform-origin: 0 0;
+  transform: rotate(45deg) translateY(-1px);
+}
+
+.hamburger-icon span:nth-child(2).active {
+  opacity: 0;
+  transform: scale(1px);
+}
+
+.hamburger-icon span:nth-child(3).active {
+  transform-origin: 0 100%;
+  transform: rotate(-45deg) translateY(1px);
+}
