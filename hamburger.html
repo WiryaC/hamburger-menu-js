@@ -4,24 +4,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+      @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
   <title></title>
-  <link rel="stylesheet" href="hamburger.css">
 </head>
 
 <body>
-  <div class="hamburger-icon">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-  
-  <div class="dropdown">
-    <ul class="list">
+  <header class="flex bg-blue-500">
+  <nav id="nav" class="flex gap-4 justify-between">
+    <div id="logo">
+      Logo
+    </div>
+    
+    <div id="menu">
+      <ul id="" class="">
+      <li><a href="#">home</a></li>
+      <li><a href="#">about</a></li>
+      <li><a href="#">katalog</a></li>
+    </ul>
+    </div>
+    
+    <div id="hamburger-icon">
+      <span class="w-px color-sky-50"></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+
+  <div id="dropdown">
+    <ul id="list-dropdown">
       <li><a href="#">home</a></li>
       <li><a href="#">about</a></li>
       <li><a href="#">katalog</a></li>
     </ul>
   </div>
+  </header>
 </body>
 
 
