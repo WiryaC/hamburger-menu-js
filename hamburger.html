@@ -14,8 +14,8 @@
 </head>
 
 <body>
-  <header class="flex bg-blue-500 h-16">
-  <nav id="nav" class="flex px-4 gap-4 justify-between w-full items-center">
+  <header class="relative flex bg-slate-50 h-16">
+  <nav id="nav" class="flex px-4 gap-4 justify-between w-full items-center shadow-lg">
     <div id="logo">
       Logo
     </div>
@@ -29,20 +29,21 @@
     </div>
     
     <div id="hamburger" class="flex flex-col justify-between h-[16px]">
-      <span id="garis1" class="block w-6 h-[3px] bg-red-50"></span>
-      <span id="garis2" class="block w-6 h-[3px] bg-red-50"></span>
-      <span id="garis3" class="block w-6 h-[3px] bg-red-50"></span>
+      <span id="garis1" class="block w-6 h-[3px] bg-slate-400 transition duration-700"></span>
+      <span id="garis2" class="block w-6 h-[3px] bg-slate-400 transition duration-700"></span>
+      <span id="garis3" class="block w-6 h-[3px] bg-slate-400 transition duration-700"></span>
     </div>
   </nav>
-  </header>
-
-  <div id="dropdown">
-    <ul id="list-dropdown">
+  <div id="dropdown" class="absolute right-3 top-15 w-35 h-30 bg-slate-50 rounded-lg shadow-xl opacity-1 transition duration-600 origin-top-right">
+    <ul id="list-dropdown" class="grid grid-cols-1 gap-4 place-items-center my-3">
       <li><a href="#">home</a></li>
       <li><a href="#">about</a></li>
       <li><a href="#">katalog</a></li>
     </ul>
   </div>
+  </header>
+
+  
 
 </body>
 
