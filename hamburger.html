@@ -9,34 +9,41 @@
       @theme {
         --color-clifford: #da373d;
       }
+      @utility translate-y-garis {
+        translate: 0 px;
+      }
+
+      @utility -translate-y-garis {
+        translate: 0 px;
+      }
     </style>
   <title></title>
 </head>
 
 <body>
-  <header class="relative flex bg-slate-50 h-16">
-  <nav id="nav" class="flex px-4 gap-4 justify-between w-full items-center shadow-lg">
+  <header class="fixed w-full max-w-full flex bg-slate-50 h-16 md:h-20 ">
+  <nav id="nav" class="flex px-4 gap-4 justify-between w-full items-center shadow-lg rounded-xl md:px-8">
     <div id="logo">
       Logo
     </div>
     
-    <div id="menu" class="hidden">
-      <ul id="" class="flex gap-4">
+    <div id="menu" class="hidden md:inline-block">
+      <ul id="" class="flex gap-8">
       <li><a href="#">home</a></li>
       <li><a href="#">about</a></li>
       <li><a href="#">katalog</a></li>
     </ul>
     </div>
     
-    <div id="hamburger" class="flex flex-col justify-between h-[16px]">
-      <span id="garis1" class="block w-6 h-[3px] bg-slate-400 transition duration-700"></span>
+    <div id="hamburger" class="flex md:hidden flex-col justify-between h-[16px]">
+      <span id="garis1" class="block w-6 h-[3px] bg-slate-400 transition duration-700 origin-top-left"></span>
       <span id="garis2" class="block w-6 h-[3px] bg-slate-400 transition duration-700"></span>
-      <span id="garis3" class="block w-6 h-[3px] bg-slate-400 transition duration-700"></span>
+      <span id="garis3" class="block w-6 h-[3px] bg-slate-400 transition duration-700 origin-bottom-left"></span>
     </div>
   </nav>
-  <div id="dropdown" class="absolute right-3 top-15 w-35 h-30 bg-slate-50 rounded-lg shadow-xl opacity-1 transition duration-600 origin-top-right">
+  <div id="dropdown" class="absolute top-13 w-full h-30 bg-slate-50 rounded-lg shadow-xl opacity-0 transition duration-600 origin-top-right">
     <ul id="list-dropdown" class="grid grid-cols-1 gap-4 place-items-center my-3">
-      <li><a href="#">home</a></li>
+      <li><a href="#" class="">home</a></li>
       <li><a href="#">about</a></li>
       <li><a href="#">katalog</a></li>
     </ul>
